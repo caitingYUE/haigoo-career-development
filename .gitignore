@@ -1,0 +1,24 @@
+# Keep private inputs, candidate materials, and generated personal outputs out of Git.
+.env
+.env.*
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp3
+*.mp4
+*.zip
+private/
+inputs/
+outputs/
+resumes/
+transcripts/
+local-evals/
+.DS_Store
+__pycache__/
